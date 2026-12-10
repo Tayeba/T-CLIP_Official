@@ -9,15 +9,13 @@
 
 ---
 
+
 ## Overview
 
 T-CLIP adapts CLIP to thermal imagery using two independently trained LoRA branches: global scene descriptions and fine-grained thermal descriptions. IR-Cap generates complementary captions from visible images. At inference, normalized branch features are combined with a configurable weight alpha for cross-modal retrieval.
 
-![IR-Cap pipeline](assets/ircap.png)
+For methodology figures, qualitative results, and additional details, please visit our [project page](https://tayeba.github.io/T-CLIP-project/).
 
-![Training](assets/training.webp)
-
-![Inference](assets/inference.png)
 
 ## Installation
 
