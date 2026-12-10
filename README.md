@@ -67,7 +67,7 @@ Example JSONL record:
 {"file_name":"example.png","text":"A pedestrian stands beside a vehicle on a street."}
 ```
 
-The `rgb` mode means global captions paired with thermal images, not RGB image training. `thermal` means fine-grained captions; `mixed` reads `mixed_data.jsonl` when available.
+The `rgb_data.jsonl` mode means global captions paired with thermal images, not RGB image training. `th_data.jsonl` means fine-grained captions; `mixed` reads `mixed_data.jsonl` when available.
 
 ## Train Independent LoRA Branches
 
